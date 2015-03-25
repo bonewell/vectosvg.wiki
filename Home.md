@@ -9,9 +9,9 @@ vectosvg [-h] source dest
 Converter subway stations schemes from pMetro format into SVG images
 
 positional arguments:
-  source      Input directory which contains *.pmz files or path to specific
+*   _source_      Input directory which contains *.pmz files or path to specific
               *.pmz file
-  dest        Output directory where will be saved SVG images
+*   _dest_        Output directory where will be saved SVG images
 
 optional arguments:
-  -h, --help  show this help message and exit
+*  _-h, --help_  show this help message and exit
