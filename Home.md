@@ -2,6 +2,7 @@
 
 ## Dependens:
 * svgwrite
+* colorutils
 
 ## Usage:
 vectosvg [-h] source dest
